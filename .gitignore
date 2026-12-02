@@ -1,0 +1,11 @@
+node_modules/
+dist/
+dist-worker/
+dist-scripts/
+coverage/
+.env
+.env.*.local
+*.log
+.DS_Store
+.turbo/
+storage/

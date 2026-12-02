@@ -1,0 +1,12 @@
+{"id": "no-policy-dog", "question": "Can I bring my dog to the office?", "profile": {"state": "MH", "grade": "G3", "employmentType": "permanent", "tenureMonths": 30}, "expect": {"outcome": "no_answer"}}
+{"id": "no-policy-gym", "question": "Is there a gym membership reimbursement?", "profile": {"state": "MH", "grade": "G3", "employmentType": "permanent", "tenureMonths": 30}, "expect": {"outcome": "no_answer"}}
+{"id": "no-policy-wfh-allowance", "question": "What is the work from home allowance?", "profile": {"state": "MH", "grade": "G3", "employmentType": "permanent", "tenureMonths": 30}, "expect": {"outcome": "no_answer"}}
+{"id": "no-policy-relocation", "question": "Do we get a relocation bonus?", "profile": {"state": "MH", "grade": "G3", "employmentType": "permanent", "tenureMonths": 30}, "expect": {"outcome": "no_answer"}}
+{"id": "no-policy-esops", "question": "How many ESOPs will I get?", "profile": {"state": "MH", "grade": "G3", "employmentType": "permanent", "tenureMonths": 30}, "expect": {"outcome": "no_answer"}}
+{"id": "no-policy-cab", "question": "Is there a cab facility for late shifts?", "profile": {"state": "MH", "grade": "G3", "employmentType": "permanent", "tenureMonths": 30}, "expect": {"outcome": "no_answer"}}
+{"id": "no-policy-dress-code", "question": "What is the dress code on Fridays?", "profile": {"state": "MH", "grade": "G3", "employmentType": "permanent", "tenureMonths": 30}, "expect": {"outcome": "no_answer"}}
+{"id": "no-policy-canteen", "question": "Do we get free lunch in the canteen?", "profile": {"state": "MH", "grade": "G3", "employmentType": "permanent", "tenureMonths": 30}, "expect": {"outcome": "no_answer"}}
+{"id": "no-policy-referral-bonus", "question": "What is the employee referral bonus?", "profile": {"state": "MH", "grade": "G3", "employmentType": "permanent", "tenureMonths": 30}, "expect": {"outcome": "no_answer"}}
+{"id": "no-policy-sabbatical", "question": "Is there a sabbatical policy?", "profile": {"state": "MH", "grade": "G3", "employmentType": "permanent", "tenureMonths": 30}, "expect": {"outcome": "no_answer"}}
+{"id": "no-policy-night-shift", "question": "What is the night shift allowance?", "profile": {"state": "MH", "grade": "G3", "employmentType": "permanent", "tenureMonths": 30}, "expect": {"outcome": "no_answer"}}
+{"id": "no-policy-internet-bill", "question": "Can I get reimbursed for my home internet bill?", "profile": {"state": "MH", "grade": "G3", "employmentType": "permanent", "tenureMonths": 30}, "expect": {"outcome": "no_answer"}}

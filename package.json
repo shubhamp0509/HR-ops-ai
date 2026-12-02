@@ -1,0 +1,24 @@
+{
+  "name": "hr-ops-ai",
+  "private": true,
+  "packageManager": "pnpm@9.15.4",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "build:packages": "pnpm --filter @hr/shared build && pnpm --filter @hr/db build",
+    "build": "pnpm build:packages && pnpm --filter @hr/api build && pnpm --filter @hr/web build",
+    "dev:api": "pnpm --filter @hr/api dev",
+    "dev:worker": "pnpm --filter @hr/api dev:worker",
+    "dev:web": "pnpm --filter @hr/web dev",
+    "infra:up": "docker compose up -d postgres redis",
+    "infra:down": "docker compose down",
+    "db:generate": "pnpm --filter @hr/db generate",
+    "db:migrate": "pnpm --filter @hr/db migrate",
+    "db:seed": "pnpm --filter @hr/db seed",
+    "db:seed:policies": "pnpm --filter @hr/api seed:policies",
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm build:packages && pnpm -r test",
+    "eval": "pnpm --filter @hr/api eval"
+  }
+}

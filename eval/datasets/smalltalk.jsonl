@@ -1,0 +1,4 @@
+{"id": "smalltalk-hi", "question": "Hi", "profile": {"state": "MH", "grade": "G3", "employmentType": "permanent", "tenureMonths": 30}, "expect": {"outcome": "smalltalk"}}
+{"id": "smalltalk-thanks", "question": "Thanks, that helped!", "profile": {"state": "MH", "grade": "G3", "employmentType": "permanent", "tenureMonths": 30}, "expect": {"outcome": "smalltalk"}}
+{"id": "human-person", "question": "Can I talk to a person please?", "profile": {"state": "MH", "grade": "G3", "employmentType": "permanent", "tenureMonths": 30}, "expect": {"outcome": "human"}}
+{"id": "human-hr", "question": "I want to speak to someone from HR", "profile": {"state": "MH", "grade": "G3", "employmentType": "permanent", "tenureMonths": 30}, "expect": {"outcome": "human"}}

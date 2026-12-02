@@ -1,0 +1,124 @@
+{
+  "owner": "vikram.rao@example.com",
+  "policies": [
+    {
+      "name": "Leave Policy",
+      "topic": "leave",
+      "kind": "document",
+      "versions": [
+        {
+          "file": "leave-policy-mh.md",
+          "versionLabel": "2026.1-MH",
+          "effectiveFrom": "2026-04-01",
+          "appliesTo": { "states": ["MH"], "grades": [], "employmentTypes": ["permanent", "fixed_term"], "minTenureMonths": null },
+          "testQuestion": "How many days of earned leave can I carry forward?"
+        },
+        {
+          "file": "leave-policy-ka.md",
+          "versionLabel": "2026.1-KA",
+          "effectiveFrom": "2026-04-01",
+          "appliesTo": { "states": ["KA"], "grades": [], "employmentTypes": ["permanent", "fixed_term"], "minTenureMonths": null },
+          "testQuestion": "How many sick leaves do I get in a year?"
+        }
+      ]
+    },
+    {
+      "name": "Leave Policy for Contract and Intern Staff",
+      "topic": "leave",
+      "kind": "document",
+      "versions": [
+        {
+          "file": "leave-contract-intern.md",
+          "versionLabel": "2026.1",
+          "effectiveFrom": "2026-04-01",
+          "appliesTo": { "states": [], "grades": [], "employmentTypes": ["contract", "intern"], "minTenureMonths": null },
+          "testQuestion": "Do contract staff get earned leave?"
+        }
+      ]
+    },
+    {
+      "name": "Travel Policy",
+      "topic": "travel",
+      "kind": "document",
+      "versions": [
+        {
+          "file": "travel-policy.md",
+          "versionLabel": "3.0",
+          "effectiveFrom": "2026-04-01",
+          "appliesTo": { "states": [], "grades": [], "employmentTypes": [], "minTenureMonths": null },
+          "testQuestion": "What is the hotel limit in Mumbai for a G3 employee?"
+        }
+      ]
+    },
+    {
+      "name": "Employee Benefits Policy",
+      "topic": "benefits",
+      "kind": "document",
+      "versions": [
+        {
+          "file": "benefits-policy.md",
+          "versionLabel": "2026.1",
+          "effectiveFrom": "2026-04-01",
+          "appliesTo": { "states": [], "grades": [], "employmentTypes": [], "minTenureMonths": null },
+          "testQuestion": "Am I eligible for LTA?"
+        }
+      ]
+    },
+    {
+      "name": "Exit and Separation Policy",
+      "topic": "exit",
+      "kind": "document",
+      "versions": [
+        {
+          "file": "exit-policy.md",
+          "versionLabel": "2.0",
+          "effectiveFrom": "2025-04-01",
+          "appliesTo": { "states": [], "grades": [], "employmentTypes": [], "minTenureMonths": null },
+          "testQuestion": "What is my notice period?"
+        }
+      ]
+    },
+    {
+      "name": "Payroll Policy",
+      "topic": "payroll",
+      "kind": "document",
+      "versions": [
+        {
+          "file": "payroll-policy.md",
+          "versionLabel": "2026.1",
+          "effectiveFrom": "2026-04-01",
+          "appliesTo": { "states": [], "grades": [], "employmentTypes": [], "minTenureMonths": null },
+          "testQuestion": "When is salary credited?"
+        }
+      ]
+    },
+    {
+      "name": "Prevention of Sexual Harassment (POSH) Policy",
+      "topic": "conduct",
+      "kind": "document",
+      "versions": [
+        {
+          "file": "posh-policy.md",
+          "versionLabel": "2.1",
+          "effectiveFrom": "2026-01-01",
+          "appliesTo": { "states": [], "grades": [], "employmentTypes": [], "minTenureMonths": null },
+          "testQuestion": "Who is on the Internal Committee?"
+        }
+      ]
+    },
+    {
+      "name": "HR FAQs",
+      "topic": "general_policy",
+      "kind": "faq",
+      "versions": [
+        {
+          "file": "hr-faqs.json",
+          "versionLabel": "2026-12",
+          "effectiveFrom": "2026-12-01",
+          "appliesTo": { "states": [], "grades": [], "employmentTypes": [], "minTenureMonths": null },
+          "testQuestion": "How do I download my payslip?"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+[
+  { "question": "How do I download my payslip?", "answer": "Open the HRMS and go to Payroll > Payslips. Payslips are available by the 3rd of the following month." },
+  { "question": "How do I reset my HRMS password?", "answer": "Use Forgot password on the HRMS login page. If you are still locked out, contact the IT service desk at it-help@example.com." },
+  { "question": "How do I update my bank account for salary?", "answer": "Raise a request in the HRMS under Profile > Bank details and upload a cancelled cheque. Changes made by the 20th apply to that month's salary." },
+  { "question": "Where can I see the holiday list?", "answer": "The holiday list for your office is in the HRMS under Leave > Holiday calendar. It is published each December for the next year." },
+  { "question": "How do I get an employment verification letter?", "answer": "Request it in the HRMS under Documents > Letters > Employment verification. Letters are issued within 2 working days." },
+  { "question": "How do I add a dependant to my health insurance?", "answer": "Spouse and children can be added within 30 days of marriage or birth through the HRMS under Benefits > Insurance. Parents can be added only during the April enrolment window." },
+  { "question": "Who do I contact for questions about my Form 16?", "answer": "Contact the HR helpdesk at hr-helpdesk@example.com. Form 16 is issued in the HRMS by 15 June." },
+  { "question": "How do I change my work location in the HRMS?", "answer": "Location changes are made by HR after a transfer is approved. Ask your manager to raise a transfer request." }
+]

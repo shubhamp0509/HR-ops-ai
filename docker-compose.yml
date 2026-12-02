@@ -1,0 +1,33 @@
+# Local infrastructure. Apps run on the host in dev (pnpm dev:api / dev:worker / dev:web).
+# Ollama also runs on the host so it can use the local GPU.
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_USER: hrops
+      POSTGRES_PASSWORD: hrops
+      POSTGRES_DB: hrops
+    ports:
+      # Host port 5433 so it doesn't clash with a locally installed Postgres on 5432.
+      - "${POSTGRES_PORT:-5433}:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./infra/postgres/init.sql:/docker-entrypoint-initdb.d/01-init.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U hrops -d hrops"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+volumes:
+  pgdata:
